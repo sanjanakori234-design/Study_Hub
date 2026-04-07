@@ -1,0 +1,41 @@
+{
+  "total": 215,
+  "placedTotal": 148,
+  "overallRate": "68.8",
+  "byDegree": {
+    "Sci&Tech": {
+      "total": 110,
+      "placed": 89,
+      "rate": "80.9",
+      "avgDegreeP": "68.4",
+      "avgSalary": "305454"
+    },
+    "Comm&Mgmt": {
+      "total": 91,
+      "placed": 52,
+      "rate": "57.1",
+      "avgDegreeP": "61.2",
+      "avgSalary": "271250"
+    },
+    "Others": {
+      "total": 14,
+      "placed": 7,
+      "rate": "50.0",
+      "avgDegreeP": "58.6",
+      "avgSalary": "250000"
+    }
+  },
+  "workexStats": {
+    "withWorkex": "75.6",
+    "withoutWorkex": "64.2"
+  },
+  "streamStats": {
+    "Science": { "total": 109, "placed": 80, "rate": "73.4" },
+    "Commerce": { "total": 62, "placed": 40, "rate": "64.5" },
+    "Arts": { "total": 11, "placed": 6, "rate": "54.5" }
+  },
+  "etestImpact": {
+    "above70": { "placementRate": "79.1" },
+    "below70": { "placementRate": "58.3" }
+  }
+}
